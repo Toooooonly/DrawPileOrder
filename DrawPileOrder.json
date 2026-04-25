@@ -1,0 +1,11 @@
+{
+  "id": "DrawPileOrder",
+  "name": "Draw Pile Order",
+  "author": "toonly",
+  "description": "Shows the local player's draw pile order in combat. It only reads local combat state and does not affect gameplay.",
+  "version": "0.1.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}
